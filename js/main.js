@@ -5,7 +5,7 @@
   const EMAIL = "cristiano1997-11@hotmail.com";
 
   /* Language (shares the "case-lang" preference with the case studies on the same domain) */
-  const titles = { en: "Cristiano Rossi · Websites for Small Businesses", pt: "Cristiano Rossi · Sites para pequenos negócios" };
+  const titles = { en: "Cristiano Rossi · Custom Websites for Any Business", pt: "Cristiano Rossi · Sites sob medida para qualquer negócio" };
   const langBtns = $$("[data-lang]");
   let lang = "en";
   function setLang(l) {

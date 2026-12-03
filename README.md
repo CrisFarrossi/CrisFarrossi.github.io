@@ -1,4 +1,4 @@
-# Cristiano Rossi · Websites for small businesses
+# Cristiano Rossi · Custom websites for any business
 
 Portfolio home page: https://crisfarrossi.github.io/
 
