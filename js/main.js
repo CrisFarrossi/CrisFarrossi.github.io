@@ -103,7 +103,7 @@
     location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
   });
 
-  /* Hero showcase: cycles through the three projects */
+  /* Hero showcase: cycles through the projects */
   const show = $("#show");
   if (show) {
     const lap = $$(".lap-screen .slide", show), ph = $$(".ph-screen .slide", show), caps = $$(".cap", show), dots = $$(".dot", show), pauseBtn = $(".pause", show);
