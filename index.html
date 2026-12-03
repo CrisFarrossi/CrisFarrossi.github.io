@@ -16,7 +16,7 @@
 <link rel="artifact-thumbnail" href="images/og-image.jpg">
 <link rel="preload" href="fonts/instrument-serif.woff2" as="font" type="font/woff2" crossorigin>
 <link rel="preload" href="fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
-<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/styles.css?v=2">
 <script>document.documentElement.classList.add("js")</script>
 </head>
 <body>
@@ -281,9 +281,7 @@
 
   <section class="about" id="about" aria-labelledby="about-title">
     <div class="wrap about-in">
-      <!-- To add a portrait: replace the .portrait div with
-           <img class="portrait" src="images/portrait.jpg" width="640" height="800" alt="Cristiano Rossi"> -->
-      <div class="portrait" aria-hidden="true"><span>CR</span></div>
+      <img class="portrait" src="images/portrait-880.webp" srcset="images/portrait-480.webp 480w, images/portrait-880.webp 880w" sizes="(max-width: 860px) 90vw, 440px" width="880" height="1100" loading="lazy" decoding="async" alt="Cristiano Rossi, smiling, with arms crossed">
       <div class="about-txt">
         <p class="eyebrow"><span class="en">About</span><span class="pt">Sobre</span></p>
         <h2 id="about-title"><span class="en">Hi, I'm <em>Cristiano.</em></span><span class="pt">Oi, eu sou o <em>Cristiano.</em></span></h2>
@@ -356,6 +354,6 @@
     </div>
   </div>
 </footer>
-<script src="js/main.js"></script>
+<script src="js/main.js?v=2"></script>
 </body>
 </html>

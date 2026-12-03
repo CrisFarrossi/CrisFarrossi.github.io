@@ -208,6 +208,7 @@ section{padding:clamp(80px,10vw,136px) 0}
 .about{background:var(--sand-2)}
 .about-in{display:grid;grid-template-columns:minmax(0,.8fr) minmax(0,1.2fr);gap:clamp(32px,6vw,96px);align-items:center}
 .portrait{position:relative;aspect-ratio:4/5;border-radius:20px;background:radial-gradient(circle at 30% 20%,#1D5856,var(--teal) 55%,var(--teal-2));display:grid;place-items:center;object-fit:cover;width:calc(100% - 24px);max-width:440px;box-shadow:24px 24px 0 var(--amber)}
+img.portrait{display:block;height:auto;background:var(--teal)}
 .portrait span{font:italic 400 clamp(96px,13vw,180px)/1 var(--serif);color:var(--on-teal)}
 .portrait span::after{content:".";color:var(--amber)}
 .about h2{font-size:clamp(40px,5.2vw,68px);margin-bottom:22px}
