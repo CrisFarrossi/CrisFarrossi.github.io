@@ -26,7 +26,7 @@
 
   /* Mobile menu */
   const menuBtn = $(".menu-btn"), nav = $("#nav");
-  const mq = matchMedia("(max-width: 920px)");
+  const mq = matchMedia("(max-width: 960px)");
   function setMenu(open) {
     menuBtn.setAttribute("aria-expanded", String(open));
     nav.classList.toggle("open", open);
@@ -55,7 +55,7 @@
       links.forEach((a) => { const on = a.getAttribute("href") === "#" + en.target.id; a.classList.toggle("active", on); on ? a.setAttribute("aria-current", "true") : a.removeAttribute("aria-current"); });
     });
   }, { rootMargin: "-45% 0px -50% 0px" });
-  ["work", "services", "process", "about", "faq", "contact"].forEach((id) => io.observe(document.getElementById(id)));
+  ["work", "compare", "services", "process", "about", "faq", "contact"].forEach((id) => io.observe(document.getElementById(id)));
 
   /* Accordion */
   $$(".acc-btn").forEach((btn) => {
@@ -103,8 +103,40 @@
     location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
   });
 
+  /* Hero showcase: cycles through the three projects */
+  const show = $("#show");
+  if (show) {
+    const lap = $$(".lap-screen .slide", show), ph = $$(".ph-screen .slide", show), caps = $$(".cap", show), dots = $$(".dot", show), pauseBtn = $(".pause", show);
+    const reduce = matchMedia("(prefers-reduced-motion: reduce)").matches;
+    let cur = 0, timer = null, paused = reduce, hover = false;
+    const go = (i) => {
+      cur = (i + lap.length) % lap.length;
+      [lap, ph, caps].forEach((set) => set.forEach((el, j) => el.classList.toggle("on", j === cur)));
+      dots.forEach((d, j) => d.setAttribute("aria-pressed", String(j === cur)));
+    };
+    const tick = () => { clearInterval(timer); if (!paused && !hover) timer = setInterval(() => go(cur + 1), 4500); };
+    const setPaused = (p) => { paused = p; pauseBtn.setAttribute("aria-pressed", String(p)); $$(".sr", pauseBtn).forEach((el) => { el.textContent = el.classList.contains("pt") ? (p ? "Continuar" : "Pausar") : (p ? "Play" : "Pause"); }); tick(); };
+    dots.forEach((d) => d.addEventListener("click", () => { go(+d.dataset.i); tick(); }));
+    pauseBtn.addEventListener("click", () => setPaused(!paused));
+    show.addEventListener("mouseenter", () => { hover = true; tick(); });
+    show.addEventListener("mouseleave", () => { hover = false; tick(); });
+    show.addEventListener("focusin", () => { hover = true; tick(); });
+    show.addEventListener("focusout", () => { hover = false; tick(); });
+    document.addEventListener("visibilitychange", () => { hover = document.hidden; tick(); });
+    setPaused(paused);
+  }
+
+  /* Before / after slider */
+  const ba = $("#ba");
+  if (ba) {
+    const range = $(".ba-range", ba);
+    const set = (v) => ba.style.setProperty("--pos", v + "%");
+    range.addEventListener("input", () => set(range.value));
+    set(range.value);
+  }
+
   /* Reveal on scroll */
-  const rev = $$(".sec-head, .proj, .svc-list li, .steps li, .about-in, .acc, .qform");
+  const rev = $$(".sec-head, .proj, .ba, .ba-points li, .svc-list li, .steps li, .about-in, .acc, .qform");
   if ("IntersectionObserver" in window && !matchMedia("(prefers-reduced-motion: reduce)").matches) {
     rev.forEach((el) => el.classList.add("reveal"));
     const ro = new IntersectionObserver((es) => es.forEach((en) => { if (en.isIntersecting) { en.target.classList.add("in"); ro.unobserve(en.target); } }), { rootMargin: "0px 0px -8% 0px" });

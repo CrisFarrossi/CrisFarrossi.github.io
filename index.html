@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Cristiano Rossi · Websites for Small Businesses</title>
 <meta name="description" content="Cristiano Rossi designs and builds custom websites for small businesses: clear copy, mobile-first design and forms that bring in customers.">
-<meta name="theme-color" content="#F4F1EA">
+<meta name="theme-color" content="#F3EFE7">
 <meta property="og:type" content="website">
 <meta property="og:title" content="Cristiano Rossi · Websites for Small Businesses">
 <meta property="og:description" content="Custom websites for small businesses: clear copy, mobile-first design and forms that bring in customers.">
@@ -21,6 +21,15 @@
 </head>
 <body>
 <a class="skip" href="#main"><span class="en">Skip to content</span><span class="pt">Pular para o conteúdo</span></a>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <symbol id="i-design" viewBox="0 0 32 32"><path d="M6 26l3-9L21 5l6 6-12 12z"/><path d="M18 8l6 6M6 26l5-2"/></symbol>
+  <symbol id="i-words" viewBox="0 0 32 32"><path d="M5 8h22M5 14h22M5 20h14M5 26h9"/></symbol>
+  <symbol id="i-phone" viewBox="0 0 32 32"><rect x="9" y="3" width="14" height="26" rx="3"/><path d="M14 25h4"/></symbol>
+  <symbol id="i-form" viewBox="0 0 32 32"><rect x="5" y="4" width="22" height="24" rx="3"/><path d="M10 11h12M10 16h12M10 22l2.5 2.5L18 19"/></symbol>
+  <symbol id="i-fast" viewBox="0 0 32 32"><path d="M18 3L7 18h8l-2 11 12-16h-8z"/></symbol>
+  <symbol id="i-launch" viewBox="0 0 32 32"><circle cx="16" cy="16" r="12"/><path d="M4 16h24M16 4c4 4 5 8 5 12s-1 8-5 12c-4-4-5-8-5-12s1-8 5-12z"/></symbol>
+</svg>
 
 <header class="top" id="top-bar">
   <div class="wrap top-in">
@@ -39,7 +48,7 @@
       <button type="button" data-lang="en" aria-pressed="true">EN</button>
       <button type="button" data-lang="pt" aria-pressed="false">PT</button>
     </div>
-    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="bars" aria-hidden="true"></span><span class="en">Menu</span><span class="pt">Menu</span></button>
+    <button class="menu-btn" type="button" aria-expanded="false" aria-controls="nav"><span class="bars" aria-hidden="true"></span><span class="menu-lbl">Menu</span></button>
   </div>
 </header>
 
@@ -47,30 +56,56 @@
   <section class="hero">
     <div class="wrap hero-in">
       <div class="hero-txt">
-        <p class="eyebrow"><span class="en">Websites for small businesses</span><span class="pt">Sites para pequenos negócios</span></p>
-        <h1 class="en">Your work is good. <em>Your website should say so.</em></h1>
-        <h1 class="pt">Seu trabalho é bom. <em>Seu site precisa mostrar isso.</em></h1>
+        <p class="status"><i aria-hidden="true"></i><span class="en">Taking new projects</span><span class="pt">Aceitando novos projetos</span></p>
+        <h1 class="en">Your work is good. <em>Your website should say&nbsp;so.</em></h1>
+        <h1 class="pt">Seu trabalho é bom. <em>Seu site precisa mostrar&nbsp;isso.</em></h1>
         <p class="lead en">I'm Cristiano Rossi. I design and build custom websites for local service businesses: clear words, honest photos, and a page that turns a visitor into a call, a booking or a quote request.</p>
         <p class="lead pt">Sou Cristiano Rossi. Crio e desenvolvo sites sob medida para negócios locais de serviços: textos claros, fotos honestas e uma página que transforma o visitante numa ligação, num agendamento ou num pedido de orçamento.</p>
         <div class="cta-row">
-          <a class="btn btn-accent" href="#contact"><span class="en">Request a quote</span><span class="pt">Peça um orçamento</span></a>
+          <a class="btn btn-amber" href="#contact"><span class="en">Request a quote</span><span class="pt">Peça um orçamento</span> <span aria-hidden="true">→</span></a>
           <a class="btn btn-line" href="#work"><span class="en">See my work</span><span class="pt">Ver projetos</span></a>
         </div>
       </div>
-      <div class="hero-art" aria-hidden="true">
-        <img class="h1i" src="images/oak-800.webp" width="800" height="500" alt="">
-        <img class="h2i" src="images/evergreen-800.webp" width="800" height="500" alt="">
-        <img class="h3i" src="images/northline-800.webp" width="800" height="500" alt="">
+
+      <div class="show" id="show" role="region" aria-roledescription="carousel" aria-label="Project previews">
+        <div class="show-stage" aria-hidden="true">
+          <div class="laptop">
+            <div class="lap-lid"><div class="lap-screen">
+              <img class="slide on" src="images/northline-screen.webp" width="1200" height="750" alt="">
+              <img class="slide" src="images/oak-screen.webp" width="1200" height="750" alt="" loading="lazy">
+              <img class="slide" src="images/evergreen-screen.webp" width="1200" height="750" alt="" loading="lazy">
+            </div></div>
+            <div class="lap-base"></div>
+          </div>
+          <div class="phone"><div class="ph-screen">
+            <img class="slide on" src="images/northline-phone.webp" width="440" height="952" alt="">
+            <img class="slide" src="images/oak-phone.webp" width="440" height="952" alt="" loading="lazy">
+            <img class="slide" src="images/evergreen-phone.webp" width="440" height="952" alt="" loading="lazy">
+          </div></div>
+        </div>
+        <div class="show-bar">
+          <div class="show-caps">
+            <p class="cap on"><b>Northline Auto Care</b><span class="en">Auto repair</span><span class="pt">Oficina mecânica</span></p>
+            <p class="cap"><b>Oak &amp; Nail</b><span class="en">Handyman services</span><span class="pt">Serviços de reparos</span></p>
+            <p class="cap"><b>Evergreen Tree Care</b><span class="en">Tree care</span><span class="pt">Cuidado de árvores</span></p>
+          </div>
+          <div class="show-ctrl">
+            <button type="button" class="dot" aria-pressed="true" data-i="0"><span class="sr">Northline Auto Care</span></button>
+            <button type="button" class="dot" aria-pressed="false" data-i="1"><span class="sr">Oak &amp; Nail</span></button>
+            <button type="button" class="dot" aria-pressed="false" data-i="2"><span class="sr">Evergreen Tree Care</span></button>
+            <button type="button" class="pause" aria-pressed="false"><span class="sr en">Pause</span><span class="sr pt">Pausar</span><i aria-hidden="true"></i></button>
+          </div>
+        </div>
       </div>
     </div>
-    <div class="wrap">
-      <ul class="facts">
-        <li><b><span class="en">Custom design</span><span class="pt">Design sob medida</span></b><span class="en">No templates. Each site gets its own look.</span><span class="pt">Nada de modelo pronto. Cada site tem sua cara.</span></li>
-        <li><b><span class="en">Written for your customers</span><span class="pt">Escrito para seus clientes</span></b><span class="en">Plain words that answer what people ask.</span><span class="pt">Palavras simples que respondem o que as pessoas perguntam.</span></li>
-        <li><b><span class="en">Built for phones</span><span class="pt">Feito para o celular</span></b><span class="en">Where most of your visitors will find you.</span><span class="pt">Onde a maioria dos visitantes vai encontrar você.</span></li>
-      </ul>
-    </div>
   </section>
+
+  <div class="mq-wrap" aria-hidden="true"><div class="marquee">
+    <div class="mq-track">
+      <span>Auto repair</span><span>Handyman</span><span>Tree care</span><span>Landscaping</span><span>Plumbing</span><span>Roofing</span><span>Cleaning</span><span>HVAC</span><span>Painting</span><span>Pest control</span>
+      <span>Auto repair</span><span>Handyman</span><span>Tree care</span><span>Landscaping</span><span>Plumbing</span><span>Roofing</span><span>Cleaning</span><span>HVAC</span><span>Painting</span><span>Pest control</span>
+    </div>
+  </div></div>
 
   <section class="work" id="work" aria-labelledby="work-title">
     <div class="wrap">
@@ -81,13 +116,22 @@
         <p class="pt">Cada projeto foi pensado para um tipo de cliente e um objetivo. Abra os sites e clique à vontade: tudo funciona, no computador e no celular.</p>
       </div>
 
-      <article class="proj">
-        <a class="proj-img" href="https://crisfarrossi.github.io/northline-auto-care/" tabindex="-1" aria-hidden="true"><img src="images/northline-1400.webp" srcset="images/northline-800.webp 800w, images/northline-1400.webp 1400w" sizes="(max-width: 860px) 92vw, 58vw" width="1400" height="875" loading="lazy" alt=""></a>
+      <article class="proj" style="--tint:#171C24">
+        <div class="proj-media">
+          <a class="browser" href="https://crisfarrossi.github.io/northline-auto-care/" tabindex="-1" aria-hidden="true">
+            <span class="b-bar"><i></i><i></i><i></i><span class="b-url">crisfarrossi.github.io/northline-auto-care</span></span>
+            <span class="b-view"><img src="images/northline-full.webp" width="800" height="4904" loading="lazy" alt=""></span>
+          </a>
+          <img class="proj-phone" src="images/northline-phone-2.webp" width="440" height="952" loading="lazy" alt="" aria-hidden="true">
+          <p class="hint" aria-hidden="true"><span class="hv en">Hover to scroll the whole page</span><span class="hv pt">Passe o mouse para rolar a página</span><span class="tc en">Full page preview</span><span class="tc pt">Prévia da página</span></p>
+        </div>
         <div class="proj-txt">
-          <p class="num">01 · <span class="en">Auto repair · Raleigh, NC</span><span class="pt">Oficina mecânica · Raleigh, NC</span></p>
+          <p class="big-num" aria-hidden="true">01</p>
+          <p class="num"><span class="en">Auto repair · Raleigh, NC</span><span class="pt">Oficina mecânica · Raleigh, NC</span></p>
           <h3>Northline Auto Care</h3>
           <p class="en">A trust-first site for an independent repair shop. Drivers pick a service, see the warning signs in plain language, and book in a short, guided form.</p>
           <p class="pt">Um site focado em confiança para uma oficina independente. O motorista escolhe o serviço, vê os sinais de alerta em linguagem simples e agenda num formulário curto e guiado.</p>
+          <ul class="chips" aria-label="Palette"><li style="--c:#171C24"></li><li style="--c:#2878F0"></li><li style="--c:#F2F4F7"></li><li style="--c:#FFFFFF"></li></ul>
           <p class="tags"><span class="en">Service explorer · Appointment form · Visit timeline</span><span class="pt">Explorador de serviços · Agendamento · Etapas da visita</span></p>
           <div class="proj-links">
             <a class="btn btn-ink" href="https://crisfarrossi.github.io/northline-auto-care/"><span class="en">View the site</span><span class="pt">Ver o site</span><span class="sr"> Northline Auto Care</span></a>
@@ -96,13 +140,22 @@
         </div>
       </article>
 
-      <article class="proj flip">
-        <a class="proj-img" href="https://crisfarrossi.github.io/oak-and-nail/" tabindex="-1" aria-hidden="true"><img src="images/oak-1400.webp" srcset="images/oak-800.webp 800w, images/oak-1400.webp 1400w" sizes="(max-width: 860px) 92vw, 58vw" width="1400" height="875" loading="lazy" alt=""></a>
+      <article class="proj flip" style="--tint:#13233A">
+        <div class="proj-media">
+          <a class="browser" href="https://crisfarrossi.github.io/oak-and-nail/" tabindex="-1" aria-hidden="true">
+            <span class="b-bar"><i></i><i></i><i></i><span class="b-url">crisfarrossi.github.io/oak-and-nail</span></span>
+            <span class="b-view"><img src="images/oak-full.webp" width="800" height="6978" loading="lazy" alt=""></span>
+          </a>
+          <img class="proj-phone" src="images/oak-phone-2.webp" width="440" height="952" loading="lazy" alt="" aria-hidden="true">
+          <p class="hint" aria-hidden="true"><span class="hv en">Hover to scroll the whole page</span><span class="hv pt">Passe o mouse para rolar a página</span><span class="tc en">Full page preview</span><span class="tc pt">Prévia da página</span></p>
+        </div>
         <div class="proj-txt">
-          <p class="num">02 · <span class="en">Handyman services · Raleigh, NC</span><span class="pt">Serviços de reparos · Raleigh, NC</span></p>
+          <p class="big-num" aria-hidden="true">02</p>
+          <p class="num"><span class="en">Handyman services · Raleigh, NC</span><span class="pt">Serviços de reparos · Raleigh, NC</span></p>
           <h3>Oak &amp; Nail</h3>
           <p class="en">A warm, practical site for a handyman. Homeowners tap what needs fixing and the estimate form opens already filled in, with room for photos of the problem.</p>
           <p class="pt">Um site acolhedor e prático para um faz-tudo. O cliente toca no que precisa de conserto e o formulário de orçamento já abre preenchido, com espaço para fotos do problema.</p>
+          <ul class="chips" aria-label="Palette"><li style="--c:#13233A"></li><li style="--c:#A45F30"></li><li style="--c:#F3EDE3"></li><li style="--c:#FBF8F3"></li></ul>
           <p class="tags"><span class="en">Custom illustrations · Estimate form with photos · Service area map</span><span class="pt">Ilustrações próprias · Orçamento com fotos · Mapa da região</span></p>
           <div class="proj-links">
             <a class="btn btn-ink" href="https://crisfarrossi.github.io/oak-and-nail/"><span class="en">View the site</span><span class="pt">Ver o site</span><span class="sr"> Oak &amp; Nail</span></a>
@@ -111,13 +164,22 @@
         </div>
       </article>
 
-      <article class="proj">
-        <a class="proj-img" href="https://crisfarrossi.github.io/evergreen-tree-care/" tabindex="-1" aria-hidden="true"><img src="images/evergreen-1400.webp" srcset="images/evergreen-800.webp 800w, images/evergreen-1400.webp 1400w" sizes="(max-width: 860px) 92vw, 58vw" width="1400" height="875" loading="lazy" alt=""></a>
+      <article class="proj" style="--tint:#1F3A2C">
+        <div class="proj-media">
+          <a class="browser" href="https://crisfarrossi.github.io/evergreen-tree-care/" tabindex="-1" aria-hidden="true">
+            <span class="b-bar"><i></i><i></i><i></i><span class="b-url">crisfarrossi.github.io/evergreen-tree-care</span></span>
+            <span class="b-view"><img src="images/evergreen-full.webp" width="800" height="5345" loading="lazy" alt=""></span>
+          </a>
+          <img class="proj-phone" src="images/evergreen-phone-2.webp" width="440" height="952" loading="lazy" alt="" aria-hidden="true">
+          <p class="hint" aria-hidden="true"><span class="hv en">Hover to scroll the whole page</span><span class="hv pt">Passe o mouse para rolar a página</span><span class="tc en">Full page preview</span><span class="tc pt">Prévia da página</span></p>
+        </div>
         <div class="proj-txt">
-          <p class="num">03 · <span class="en">Tree care · Charlotte, NC</span><span class="pt">Cuidado de árvores · Charlotte, NC</span></p>
+          <p class="big-num" aria-hidden="true">03</p>
+          <p class="num"><span class="en">Tree care · Charlotte, NC</span><span class="pt">Cuidado de árvores · Charlotte, NC</span></p>
           <h3>Evergreen Tree Care</h3>
           <p class="en">An editorial site for an arborist. A three-question service finder points homeowners to the right job, and storm emergencies get their own fast path.</p>
           <p class="pt">Um site com cara de revista para uma empresa de arboricultura. Um guia de três perguntas leva o cliente ao serviço certo, e emergências de tempestade têm um caminho rápido próprio.</p>
+          <ul class="chips" aria-label="Palette"><li style="--c:#1F3A2C"></li><li style="--c:#9A5F2A"></li><li style="--c:#E8DFCF"></li><li style="--c:#F7F4EE"></li></ul>
           <p class="tags"><span class="en">Service finder · Filterable gallery · Emergency path</span><span class="pt">Guia de serviços · Galeria com filtros · Atalho de emergência</span></p>
           <div class="proj-links">
             <a class="btn btn-ink" href="https://crisfarrossi.github.io/evergreen-tree-care/"><span class="en">View the site</span><span class="pt">Ver o site</span><span class="sr"> Evergreen Tree Care</span></a>
@@ -131,20 +193,46 @@
     </div>
   </section>
 
+  <section class="compare" id="compare" aria-labelledby="cmp-title">
+    <div class="wrap">
+      <div class="sec-head">
+        <p class="eyebrow"><span class="en">Before &amp; after</span><span class="pt">Antes e depois</span></p>
+        <h2 id="cmp-title"><span class="en">From “we have a website” <em>to “they called us.”</em></span><span class="pt">De “temos um site” <em>para “eles ligaram.”</em></span></h2>
+        <p class="en">Drag the handle. Same kind of business, same information, a very different first impression.</p>
+        <p class="pt">Arraste o controle. Mesmo tipo de negócio, a mesma informação, uma primeira impressão muito diferente.</p>
+      </div>
+      <div class="ba" id="ba" style="--pos:50%">
+        <img class="ba-after" src="images/northline-screen.webp" width="1200" height="750" loading="lazy" alt="After: the Northline Auto Care homepage, with a clear headline, a photo of a technician and two buttons">
+        <div class="ba-before"><img src="images/before.webp" width="1200" height="750" loading="lazy" alt="Before: a dated auto repair website with tiny text, a placeholder photo and no clear next step"></div>
+        <span class="ba-tag ba-tag-b"><span class="en">Before</span><span class="pt">Antes</span></span>
+        <span class="ba-tag ba-tag-a"><span class="en">After</span><span class="pt">Depois</span></span>
+        <span class="ba-line" aria-hidden="true"><span class="ba-knob"></span></span>
+        <input class="ba-range" type="range" min="0" max="100" value="50" aria-label="Before and after comparison: move to reveal more of either version">
+      </div>
+      <p class="ba-cap en">The “before” is an example of a typical outdated small-business site, made for this comparison. It is not a real business.</p>
+      <p class="ba-cap pt">O “antes” é um exemplo de site antiquado típico de pequeno negócio, feito para esta comparação. Não é uma empresa real.</p>
+      <ul class="ba-points">
+        <li><b><span class="en">Says what you do in one look</span><span class="pt">Diz o que você faz num olhar</span></b><span class="en">A clear headline instead of “Welcome to our website!!”</span><span class="pt">Um título claro no lugar de “Bem-vindo ao nosso site!!”</span></li>
+        <li><b><span class="en">One obvious next step</span><span class="pt">Um próximo passo óbvio</span></b><span class="en">Booking and calling are always one tap away.</span><span class="pt">Agendar e ligar ficam sempre a um toque.</span></li>
+        <li><b><span class="en">Real photos, real details</span><span class="pt">Fotos e detalhes de verdade</span></b><span class="en">Services, hours and answers people look for.</span><span class="pt">Serviços, horários e as respostas que as pessoas procuram.</span></li>
+      </ul>
+    </div>
+  </section>
+
   <section class="services" id="services" aria-labelledby="svc-title">
     <div class="wrap">
       <div class="sec-head">
         <p class="eyebrow"><span class="en">What you get</span><span class="pt">O que inclui</span></p>
         <h2 id="svc-title"><span class="en">A complete website, <em>not just a design.</em></span><span class="pt">Um site completo, <em>não só um layout.</em></span></h2>
       </div>
-      <ol class="svc-list">
-        <li><h3><span class="en">Design made for your business</span><span class="pt">Design feito para o seu negócio</span></h3><p class="en">Colors, type and layout chosen for your trade and your customers, so you don't look like everyone else in town.</p><p class="pt">Cores, fontes e layout escolhidos para o seu setor e os seus clientes, para você não parecer igual a todo mundo da cidade.</p></li>
-        <li><h3><span class="en">The words, written for you</span><span class="pt">Os textos, escritos para você</span></h3><p class="en">Clear copy for every section, from the headline to the FAQ. You review it; you don't have to write it.</p><p class="pt">Textos claros para cada seção, do título às perguntas frequentes. Você revisa, mas não precisa escrever.</p></li>
-        <li><h3><span class="en">Phones first</span><span class="pt">Celular em primeiro lugar</span></h3><p class="en">Every section is designed and tested on small screens, with buttons large enough to tap and nothing cut off.</p><p class="pt">Cada seção é desenhada e testada em telas pequenas, com botões grandes o suficiente para tocar e nada cortado.</p></li>
-        <li><h3><span class="en">Forms that bring in work</span><span class="pt">Formulários que trazem clientes</span></h3><p class="en">Quote or booking forms that guide people and catch mistakes, connected to your email or the tool you already use.</p><p class="pt">Formulários de orçamento ou agendamento que orientam e evitam erros, ligados ao seu e-mail ou à ferramenta que você já usa.</p></li>
-        <li><h3><span class="en">Fast and accessible</span><span class="pt">Rápido e acessível</span></h3><p class="en">Light pages, optimized photos, readable contrast and full keyboard support, so more people can use your site.</p><p class="pt">Páginas leves, fotos otimizadas, contraste legível e navegação completa por teclado, para que mais gente consiga usar seu site.</p></li>
-        <li><h3><span class="en">Launch, explained</span><span class="pt">Publicação sem mistério</span></h3><p class="en">I help you put the site on your own domain and hosting, in your name, and explain what you own.</p><p class="pt">Ajudo a colocar o site no seu próprio domínio e hospedagem, no seu nome, e explico o que é seu.</p></li>
-      </ol>
+      <ul class="svc-list">
+        <li><svg class="ic" aria-hidden="true"><use href="#i-design"/></svg><h3><span class="en">Design made for your business</span><span class="pt">Design feito para o seu negócio</span></h3><p class="en">Colors, type and layout chosen for your trade and your customers, so you don't look like everyone else in town.</p><p class="pt">Cores, fontes e layout escolhidos para o seu setor e os seus clientes, para você não parecer igual a todo mundo da cidade.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-words"/></svg><h3><span class="en">The words, written for you</span><span class="pt">Os textos, escritos para você</span></h3><p class="en">Clear copy for every section, from the headline to the FAQ. You review it; you don't have to write it.</p><p class="pt">Textos claros para cada seção, do título às perguntas frequentes. Você revisa, mas não precisa escrever.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-phone"/></svg><h3><span class="en">Phones first</span><span class="pt">Celular em primeiro lugar</span></h3><p class="en">Every section is designed and tested on small screens, with buttons large enough to tap and nothing cut off.</p><p class="pt">Cada seção é desenhada e testada em telas pequenas, com botões grandes o suficiente para tocar e nada cortado.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-form"/></svg><h3><span class="en">Forms that bring in work</span><span class="pt">Formulários que trazem clientes</span></h3><p class="en">Quote or booking forms that guide people and catch mistakes, connected to your email or the tool you already use.</p><p class="pt">Formulários de orçamento ou agendamento que orientam e evitam erros, ligados ao seu e-mail ou à ferramenta que você já usa.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-fast"/></svg><h3><span class="en">Fast and accessible</span><span class="pt">Rápido e acessível</span></h3><p class="en">Light pages, optimized photos, readable contrast and full keyboard support, so more people can use your site.</p><p class="pt">Páginas leves, fotos otimizadas, contraste legível e navegação completa por teclado, para que mais gente consiga usar seu site.</p></li>
+        <li><svg class="ic" aria-hidden="true"><use href="#i-launch"/></svg><h3><span class="en">Launch, explained</span><span class="pt">Publicação sem mistério</span></h3><p class="en">I help you put the site on your own domain and hosting, in your name, and explain what you own.</p><p class="pt">Ajudo a colocar o site no seu próprio domínio e hospedagem, no seu nome, e explico o que é seu.</p></li>
+      </ul>
     </div>
   </section>
 
@@ -173,8 +261,9 @@
         <h2 id="about-title"><span class="en">Hi, I'm <em>Cristiano.</em></span><span class="pt">Oi, eu sou o <em>Cristiano.</em></span></h2>
         <p class="en">I make websites for the kind of businesses people find when something breaks, needs fixing or needs looking after. Owners of those businesses are busy, so I take care of the whole thing: the design, the words, the photos and the code.</p>
         <p class="pt">Faço sites para o tipo de negócio que as pessoas procuram quando algo quebra, precisa de conserto ou de cuidado. Os donos desses negócios são ocupados, então eu cuido de tudo: o design, os textos, as fotos e o código.</p>
-        <p class="en">I care about the details customers notice without thinking about them: a form that tells you what's wrong, a phone number you can tap, a page that loads quickly in a parking lot. And I keep it honest. No fake reviews, no invented numbers.</p>
-        <p class="pt">Me importo com os detalhes que o cliente percebe sem nem pensar: um formulário que diz o que está errado, um telefone que dá para tocar, uma página que carrega rápido no estacionamento. E mantenho tudo honesto: nada de avaliações falsas nem números inventados.</p>
+        <p class="en">I care about the details customers notice without thinking about them: a form that tells you what's wrong, a phone number you can tap, a page that loads quickly in a parking lot.</p>
+        <p class="pt">Me importo com os detalhes que o cliente percebe sem nem pensar: um formulário que diz o que está errado, um telefone que dá para tocar, uma página que carrega rápido no estacionamento.</p>
+        <blockquote class="pull"><span class="en">No fake reviews. No invented numbers. Just a site that tells the truth, well.</span><span class="pt">Nada de avaliações falsas. Nada de números inventados. Só um site que conta a verdade, e bem.</span></blockquote>
       </div>
     </div>
   </section>
@@ -219,7 +308,7 @@
           <div class="field"><label for="q-site"><span class="en">Current website</span><span class="pt">Site atual</span> <small><span class="en">(if any)</span><span class="pt">(se tiver)</span></small></label><input id="q-site" name="site" inputmode="url" placeholder="www."></div>
         </div>
         <div class="field"><label for="q-msg"><span class="en">What do you need?</span><span class="pt">Do que você precisa?</span> <span aria-hidden="true">*</span></label><textarea id="q-msg" name="message" rows="5" required aria-describedby="q-msg-err" data-ph-en="A new website, a redesign, a booking form…" data-ph-pt="Um site novo, refazer o atual, um formulário de agendamento…" placeholder="A new website, a redesign, a booking form…"></textarea><p class="err" id="q-msg-err"></p></div>
-        <button class="btn btn-accent" type="submit"><span class="en">Write my email</span><span class="pt">Montar meu e-mail</span></button>
+        <button class="btn btn-amber" type="submit"><span class="en">Write my email</span><span class="pt">Montar meu e-mail</span> <span aria-hidden="true">→</span></button>
         <p class="form-note en">This opens your email app with your message ready to send. Nothing is sent until you press send.</p>
         <p class="form-note pt">Isso abre seu aplicativo de e-mail com a mensagem pronta. Nada é enviado até você clicar em enviar.</p>
         <p class="form-status" id="q-status" role="status"></p>
@@ -229,9 +318,12 @@
 </main>
 
 <footer class="foot">
-  <div class="wrap foot-in">
-    <p>© <span id="year">2026</span> Cristiano Rossi</p>
-    <p><a href="mailto:cristiano1997-11@hotmail.com">cristiano1997-11@hotmail.com</a> · <a href="https://github.com/CrisFarrossi" rel="noopener">GitHub</a> · <a href="#main"><span class="en">Back to top ↑</span><span class="pt">Voltar ao topo ↑</span></a></p>
+  <div class="wrap">
+    <p class="giant" aria-hidden="true">Cristiano <em>Rossi</em></p>
+    <div class="foot-in">
+      <p>© <span id="year">2026</span> Cristiano Rossi · <span class="en">Websites for small businesses</span><span class="pt">Sites para pequenos negócios</span></p>
+      <p><a href="mailto:cristiano1997-11@hotmail.com">cristiano1997-11@hotmail.com</a> · <a href="https://github.com/CrisFarrossi" rel="noopener">GitHub</a> · <a href="#main"><span class="en">Back to top ↑</span><span class="pt">Voltar ao topo ↑</span></a></p>
+    </div>
   </div>
 </footer>
 <script src="js/main.js"></script>
