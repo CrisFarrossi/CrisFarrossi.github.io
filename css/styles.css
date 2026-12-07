@@ -88,6 +88,7 @@ main:focus{outline:none}
 .ind{border-block:1px solid var(--line)}
 .ind-in{display:flex;flex-wrap:wrap;align-items:center;gap:8px 28px;padding-block:22px;font-size:14.5px;color:var(--faint)}
 .ind-in b{font-weight:500;color:var(--muted)}
+.ind-in em{font-style:normal;font-weight:600;color:var(--ac)}
 
 /* Showcase */
 .show{position:relative;background:var(--bg-2);border:1px solid var(--line-2);border-radius:22px;padding:clamp(26px,3.4vw,44px) clamp(18px,3vw,40px) 18px;overflow:hidden;box-shadow:0 0 100px -10px rgba(52,211,153,.12),0 40px 80px -40px rgba(0,0,0,.9)}
