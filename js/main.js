@@ -2,7 +2,7 @@
   const root = document.documentElement;
   const $ = (s, c = document) => c.querySelector(s);
   const $$ = (s, c = document) => [...c.querySelectorAll(s)];
-  const EMAIL = "cristiano1997-11@hotmail.com";
+  const EMAIL = "hello@crisfarrossi.com.br";
 
   /* Language (shares the "case-lang" preference with the case studies on the same domain) */
   const titles = { en: "Cristiano Rossi · Custom Websites for Any Business", pt: "Cristiano Rossi · Sites sob medida para qualquer negócio" };

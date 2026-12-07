@@ -1,6 +1,6 @@
 # Cristiano Rossi · Custom websites for any business
 
-Portfolio home page: https://crisfarrossi.github.io/
+Portfolio home page: https://crisfarrossi.com.br/
 
 Static HTML/CSS/JS, no build step. Bilingual (EN/PT) with a language toggle that shares its preference with the case studies.
 
@@ -14,6 +14,6 @@ The quote form does not send anything by itself: it opens the visitor's email ap
 To add a portrait, put `images/portrait.jpg` in place and follow the comment above the `.portrait` element in `index.html`.
 
 ## Projects
-- Northline Auto Care: https://crisfarrossi.github.io/northline-auto-care/
-- Oak & Nail: https://crisfarrossi.github.io/oak-and-nail/
-- Evergreen Tree Care: https://crisfarrossi.github.io/evergreen-tree-care/
+- Northline Auto Care: https://crisfarrossi.com.br/northline-auto-care/
+- Oak & Nail: https://crisfarrossi.com.br/oak-and-nail/
+- Evergreen Tree Care: https://crisfarrossi.com.br/evergreen-tree-care/
