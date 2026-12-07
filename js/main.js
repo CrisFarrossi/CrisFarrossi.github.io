@@ -66,41 +66,62 @@
     });
   });
 
-  /* Quote form: composes an email in the visitor's own mail app */
-  const form = $("#qform"), status = $("#q-status");
+  /* Quote form: sends straight to my inbox through Web3Forms (the access key is public by design) */
+  const WEB3FORMS_KEY = "440774f6-6292-4c4d-8fbc-11e704da7fb3";
+  const form = $("#qform"), status = $("#q-status"), send = $("#q-send");
+  const opened = Date.now();
   const msgs = {
-    en: { "q-name": "Please enter your name.", "q-msg": "Please tell me a little about what you need.", fix: "Please check the highlighted fields.", ok: "Your email app should open now. If it doesn't, write to " + EMAIL + "." },
-    pt: { "q-name": "Digite seu nome.", "q-msg": "Conte um pouco do que você precisa.", fix: "Confira os campos destacados.", ok: "Seu aplicativo de e-mail deve abrir agora. Se não abrir, escreva para " + EMAIL + "." },
+    en: { "q-name": "Please enter your name.", "q-email": "Please enter an email I can reply to.", "q-msg": "Please tell me a little about what you need.", fix: "Please check the highlighted fields.", sending: "Sending…", ok: "Thanks! Your request is on its way. I'll reply by email soon.", fail: "Something went wrong and your message wasn't sent. Please email me at " + EMAIL + " or message me on WhatsApp." },
+    pt: { "q-name": "Digite seu nome.", "q-email": "Digite um e-mail para eu responder.", "q-msg": "Conte um pouco do que você precisa.", fix: "Confira os campos destacados.", sending: "Enviando…", ok: "Obrigado! Seu pedido foi enviado. Respondo por e-mail em breve.", fail: "Algo deu errado e a mensagem não foi enviada. Escreva para " + EMAIL + " ou me chame no WhatsApp." },
   };
+  const isEmail = (x) => /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/.test(x);
   function validate(id) {
     const el = document.getElementById(id), err = document.getElementById(id + "-err");
-    const bad = !el.value.trim();
+    const val = el.value.trim();
+    const bad = id === "q-email" ? !isEmail(val) : !val;
     el.closest(".field").classList.toggle("invalid", bad);
     el.setAttribute("aria-invalid", String(bad));
     err.textContent = bad ? msgs[lang][id] : "";
     return !bad;
   }
-  ["q-name", "q-msg"].forEach((id) => {
+  const req = ["q-name", "q-email", "q-msg"];
+  req.forEach((id) => {
     const el = document.getElementById(id);
     el.addEventListener("blur", () => { if (el.closest(".field").classList.contains("invalid") || el.value) validate(id); });
     el.addEventListener("input", () => { if (el.closest(".field").classList.contains("invalid")) validate(id); });
   });
-  form.addEventListener("submit", (e) => {
+  const setStatus = (text, kind) => { status.textContent = text; status.dataset.kind = kind || ""; };
+  form.addEventListener("submit", async (e) => {
     e.preventDefault();
-    const ok = ["q-name", "q-msg"].map(validate);
-    if (ok.includes(false)) { status.textContent = msgs[lang].fix; document.getElementById(ok[0] ? "q-msg" : "q-name").focus(); return; }
+    const ok = req.map(validate);
+    if (ok.includes(false)) { setStatus(msgs[lang].fix, "error"); document.getElementById(req[ok.indexOf(false)]).focus(); return; }
     const v = (id) => document.getElementById(id).value.trim();
+    // Bots: the hidden checkbox gets ticked, or the form is sent in under 3 seconds. Pretend it worked.
+    if ($("#q-hp").checked || Date.now() - opened < 3000) { form.reset(); setStatus(msgs[lang].ok, "ok"); return; }
     const biz = v("q-biz");
-    const subject = "Website quote request" + (biz ? " – " + biz : "");
-    const lines = [
-      "Name: " + v("q-name"),
-      biz ? "Business: " + biz : null,
-      v("q-type") ? "Type of business: " + v("q-type") : null,
-      v("q-site") ? "Current website: " + v("q-site") : null,
-      "", v("q-msg"),
-    ].filter((x) => x !== null);
-    status.textContent = msgs[lang].ok;
-    location.href = "mailto:" + EMAIL + "?subject=" + encodeURIComponent(subject) + "&body=" + encodeURIComponent(lines.join("\n"));
+    const data = {
+      access_key: WEB3FORMS_KEY,
+      subject: "New quote request" + (biz ? " – " + biz : " from " + v("q-name")),
+      from_name: "crisfarrossi.com.br",
+      replyto: v("q-email"),
+      Name: v("q-name"),
+      Email: v("q-email"),
+      Business: biz || "–",
+      "Type of business": v("q-type") || "–",
+      "Current website": v("q-site") || "–",
+      Message: v("q-msg"),
+      Language: lang === "pt" ? "Português" : "English",
+      botcheck: false,
+    };
+    send.disabled = true; setStatus(msgs[lang].sending, "");
+    try {
+      const res = await fetch("https://api.web3forms.com/submit", { method: "POST", headers: { "Content-Type": "application/json", Accept: "application/json" }, body: JSON.stringify(data) });
+      const out = await res.json().catch(() => ({}));
+      if (!res.ok || !out.success) throw new Error(out.message || res.status);
+      form.reset(); setStatus(msgs[lang].ok, "ok");
+    } catch (err) {
+      setStatus(msgs[lang].fail, "error");
+    } finally { send.disabled = false; }
   });
 
   /* Hero showcase: cycles through the projects */

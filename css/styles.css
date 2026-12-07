@@ -254,6 +254,18 @@ img.portrait{display:block;height:auto}
 .form-note{font-size:14px;color:var(--muted);margin-top:12px;text-align:center}
 .form-status{font-size:15px;margin-top:12px;text-align:center;font-weight:600;color:var(--ac)}
 .form-status:empty{display:none}
+.form-status[data-kind=error]{color:#F87171}
+.form-status[data-kind=ok]{padding:12px 14px;border-radius:10px;background:var(--ac-soft);border:1px solid rgba(52,211,153,.3)}
+.qform .btn:disabled{opacity:.6;cursor:wait;transform:none}
+.hp{position:absolute!important;left:-9999px;width:1px;height:1px;overflow:hidden}
+.qform{position:relative}
+.alt{margin-top:32px;padding-top:26px;border-top:1px solid var(--line-2)}
+.alt-lbl{font-weight:600;color:var(--ink);margin-bottom:12px}
+.btn-wa{background:#25D366;color:#062E16;gap:10px}
+.btn-wa:hover{background:#3BE07A}
+.wa-ic{width:20px;height:20px;fill:currentColor;flex:none}
+.alt .direct{margin-top:18px;font-size:16px;color:var(--muted)}
+.alt .direct a{font-size:16px}
 
 /* Footer */
 .foot{background:var(--bg);border-top:1px solid var(--line);color:var(--muted);font-size:14.5px;overflow:hidden}
