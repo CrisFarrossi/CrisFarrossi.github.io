@@ -5,7 +5,7 @@
 
 :root{
   --bg:#0D0F12;--bg-2:#121519;--card:#171A1F;--line:#24282E;--line-2:#30353C;
-  --ink:#F4F4F5;--text:#D4D4D8;--muted:#A1A1AA;--faint:#71717A;
+  --ink:#F4F4F5;--text:#D4D4D8;--muted:#A1A1AA;--faint:#8A8A93;
   --ac:#34D399;--ac-hover:#5BE0AE;--on-ac:#04130D;--ac-soft:rgba(52,211,153,.12);
   --sans:"Geist",system-ui,-apple-system,"Segoe UI",sans-serif;
   --r:12px;--head:72px;--ease:cubic-bezier(.22,.7,.2,1);
